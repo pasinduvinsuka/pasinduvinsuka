@@ -26,20 +26,20 @@
 </div> -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C864%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C918%20hrs%2019%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-71%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-107%20hrs%2020%20mins-blue?style=flat)
 
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   2680 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.19 % 
-Tuesday                  3047 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.04 % 
-Wednesday                1249 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
-Thursday                 11299 commits       ███████░░░░░░░░░░░░░░░░░░   26.10 % 
-Friday                   4087 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.44 % 
-Saturday                 5694 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.15 % 
-Sunday                   15241 commits       █████████░░░░░░░░░░░░░░░░   35.20 % 
+Monday                   3586 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
+Tuesday                  2153 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
+Wednesday                1929 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
+Thursday                 11502 commits       ███████░░░░░░░░░░░░░░░░░░   26.29 % 
+Friday                   2845 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
+Saturday                 7062 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
+Sunday                   14672 commits       ████████░░░░░░░░░░░░░░░░░   33.54 % 
 ```
 
 
@@ -47,59 +47,59 @@ Sunday                   15241 commits       █████████░░�
 
 ```text
 💬 Programming Languages: 
-C#                       1 hr 27 mins        █████████░░░░░░░░░░░░░░░░   37.82 % 
-Text                     44 mins             █████░░░░░░░░░░░░░░░░░░░░   19.17 % 
-TypeScript               43 mins             █████░░░░░░░░░░░░░░░░░░░░   18.86 % 
-C++                      22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
-SQL                      22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 % 
+C                        2 hrs 35 mins       ██████████████░░░░░░░░░░░   56.84 % 
+C#                       25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.28 % 
+Other                    25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.22 % 
+JavaScript               24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
+TypeScript               13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 14 mins       ███████████████░░░░░░░░░░   58.44 % 
-Antigravity IDE          1 hr 28 mins        ██████████░░░░░░░░░░░░░░░   38.60 % 
-Antigravity Desktop      6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
+Antigravity IDE          2 hrs 50 mins       ████████████████░░░░░░░░░   62.36 % 
+Claude Code              1 hr 43 mins        █████████░░░░░░░░░░░░░░░░   37.64 % 
 
 🐱‍💻 Projects: 
-Stassen_Tea_Solution_BE  2 hrs 8 mins        ██████████████░░░░░░░░░░░   55.69 % 
-Stassen_Tea_Solution_FE  43 mins             █████░░░░░░░░░░░░░░░░░░░░   18.86 % 
-fyp                      35 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
-llama.cpp                22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
+fyp                      2 hrs 22 mins       █████████████░░░░░░░░░░░░   52.00 % 
+Stassen_Tea_Solution_BE  1 hr 9 mins         ██████░░░░░░░░░░░░░░░░░░░   25.25 % 
+v2                       17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
+modules                  17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
+Stassen_Tea_Solution_FE  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
 
 💻 Operating System: 
-Windows                  2 hrs 51 mins       ███████████████████░░░░░░   74.54 % 
-Linux                    58 mins             ██████░░░░░░░░░░░░░░░░░░░   25.46 % 
+Linux                    2 hrs 43 mins       ███████████████░░░░░░░░░░   59.69 % 
+Windows                  1 hr 50 mins        ██████████░░░░░░░░░░░░░░░   40.31 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 26 mins (63.66%)
+⏱ AI Coding Time: 1 hr 43 mins (37.64%)
 
-✍️ 406 lines written by AI, 159 lines written by hand (71.86% AI-written)
+✍️ 1,584 lines written by AI, 135 lines written by hand (92.15% AI-written)
 
-🔤 1,239,289 Input Tokens, 114,773 Output Tokens
+🔤 2,143,890 Input Tokens, 149,351 Output Tokens
 
-💵 $11.92 Estimated AI Cost This Week
+💵 $16.35 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 38 AI Prompts
+🧠 7 AI Sessions, 37 AI Prompts
 
-Opus                     414 lines           █████████████████████████   100.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     1,269 lines         ████████████████████░░░░░   78.77 % 
+Sonnet                   342 lines           █████░░░░░░░░░░░░░░░░░░░░   21.23 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 71.86% of written lines came from AI
-📚 Verbose Prompter — average 1,747 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 31.91% of changed lines were hand-edited
+🤖 AI-Driven — 92.15% of written lines came from AI
+📄 Detailed Prompter — average 1,015 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 12.02% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               32 repos            ███████░░░░░░░░░░░░░░░░░░   28.32 % 
-Java                     22 repos            █████░░░░░░░░░░░░░░░░░░░░   19.47 % 
-Python                   4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
-C                        3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
-Jupyter Notebook         1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
+TypeScript               33 repos            ███████░░░░░░░░░░░░░░░░░░   27.97 % 
+Python                   5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
+C                        3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
+TeX                      2 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
+TSQL                     1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 ```
 
 
