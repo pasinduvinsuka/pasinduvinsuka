@@ -5,6 +5,9 @@ on:
     # Runs at 12am IST
     - cron: '30 18 * * *'
   workflow_dispatch:
+permissions:
+  contents: write
+
 jobs:
   update-readme:
     name: Update Readme with Metrics
@@ -12,7 +15,8 @@ jobs:
     steps:
       - uses: anmol098/waka-readme-stats@master
         with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          # WakaTime OAuth access token, not a plugin API key.
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           SHOW_COMMIT: "False"
           SHOW_TIMEZONE: "False"
