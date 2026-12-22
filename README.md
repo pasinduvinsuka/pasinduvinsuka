@@ -26,9 +26,9 @@
 </div> -->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C918%20hrs%2019%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C923%20hrs-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-107%20hrs%2020%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-108%20hrs%202%20mins-blue?style=flat)
 
 📅 **I'm Most Productive on Sunday** 
 
@@ -47,49 +47,51 @@ Sunday                   14672 commits       ████████░░░�
 
 ```text
 💬 Programming Languages: 
-C                        2 hrs 35 mins       ██████████████░░░░░░░░░░░   56.84 % 
-C#                       25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.28 % 
-Other                    25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.22 % 
-JavaScript               24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
-TypeScript               13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
+C                        6 hrs 16 mins       ██████████████████░░░░░░░   72.33 % 
+Other                    40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 % 
+TypeScript               35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.79 % 
+C#                       28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
+Markdown                 19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
 
 🔥 Editors: 
-Antigravity IDE          2 hrs 50 mins       ████████████████░░░░░░░░░   62.36 % 
-Claude Code              1 hr 43 mins        █████████░░░░░░░░░░░░░░░░   37.64 % 
+Antigravity IDE          6 hrs 34 mins       ███████████████████░░░░░░   75.76 % 
+Claude Code              2 hrs 2 mins        ██████░░░░░░░░░░░░░░░░░░░   23.59 % 
+Antigravity              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
 
 🐱‍💻 Projects: 
-fyp                      2 hrs 22 mins       █████████████░░░░░░░░░░░░   52.00 % 
-Stassen_Tea_Solution_BE  1 hr 9 mins         ██████░░░░░░░░░░░░░░░░░░░   25.25 % 
-v2                       17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.53 % 
-modules                  17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
-Stassen_Tea_Solution_FE  13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
+finally_its_c            3 hrs 4 mins        █████████░░░░░░░░░░░░░░░░   35.51 % 
+fyp                      2 hrs 51 mins       ████████░░░░░░░░░░░░░░░░░   32.86 % 
+Stassen_Tea_Solution_BE  1 hr 19 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
+Stassen_Tea_Solution_FE  35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.79 % 
+modules                  17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
 
 💻 Operating System: 
-Linux                    2 hrs 43 mins       ███████████████░░░░░░░░░░   59.69 % 
-Windows                  1 hr 50 mins        ██████████░░░░░░░░░░░░░░░   40.31 % 
+Windows                  5 hrs 37 mins       ████████████████░░░░░░░░░   64.82 % 
+Linux                    3 hrs 3 mins        █████████░░░░░░░░░░░░░░░░   35.18 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 43 mins (37.64%)
+⏱ AI Coding Time: 2 hrs 8 mins (24.76%)
 
-✍️ 1,584 lines written by AI, 135 lines written by hand (92.15% AI-written)
+✍️ 2,571 lines written by AI, 439 lines written by hand (85.42% AI-written)
 
-🔤 2,143,890 Input Tokens, 149,351 Output Tokens
+🔤 3,364,887 Input Tokens, 156,152 Output Tokens
 
-💵 $16.35 Estimated AI Cost This Week
+💵 $22.18 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 37 AI Prompts
+🧠 12 AI Sessions, 53 AI Prompts
 
-Opus                     1,269 lines         ████████████████████░░░░░   78.77 % 
-Sonnet                   342 lines           █████░░░░░░░░░░░░░░░░░░░░   21.23 % 
+Opus                     2,271 lines         ██████████████████████░░░   86.91 % 
+Sonnet                   342 lines           ███░░░░░░░░░░░░░░░░░░░░░░   13.09 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 92.15% of written lines came from AI
-📄 Detailed Prompter — average 1,015 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 12.02% of changed lines were hand-edited
+🤖 AI-Driven — 85.42% of written lines came from AI
+📄 Detailed Prompter — average 729 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 19.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
