@@ -35,7 +35,7 @@
 ```text
 Monday                   3586 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
 Tuesday                  2153 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
-Wednesday                1929 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
+Wednesday                1930 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   04.41 % 
 Thursday                 11502 commits       ███████░░░░░░░░░░░░░░░░░░   26.29 % 
 Friday                   2845 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
 Saturday                 7062 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
@@ -47,51 +47,51 @@ Sunday                   14672 commits       ████████░░░�
 
 ```text
 💬 Programming Languages: 
-C                        6 hrs 16 mins       ██████████████████░░░░░░░   72.33 % 
-Other                    40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 % 
-TypeScript               35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.79 % 
-C#                       28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
-Markdown                 19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
+C                        5 hrs 46 mins       ███████████████████░░░░░░   74.97 % 
+Other                    40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
+TypeScript               35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
+C#                       18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.96 % 
+SQL                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
 
 🔥 Editors: 
-Antigravity IDE          6 hrs 34 mins       ███████████████████░░░░░░   75.76 % 
-Claude Code              2 hrs 2 mins        ██████░░░░░░░░░░░░░░░░░░░   23.59 % 
-Antigravity              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
+Antigravity IDE          6 hrs 4 mins        ████████████████████░░░░░   78.83 % 
+Claude Code              1 hr 34 mins        █████░░░░░░░░░░░░░░░░░░░░   20.43 % 
+Antigravity              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
 
 🐱‍💻 Projects: 
-finally_its_c            3 hrs 4 mins        █████████░░░░░░░░░░░░░░░░   35.51 % 
-fyp                      2 hrs 51 mins       ████████░░░░░░░░░░░░░░░░░   32.86 % 
-Stassen_Tea_Solution_BE  1 hr 19 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.30 % 
-Stassen_Tea_Solution_FE  35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.79 % 
-modules                  17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
+finally_its_c            3 hrs 4 mins        ██████████░░░░░░░░░░░░░░░   39.96 % 
+fyp                      2 hrs 24 mins       ████████░░░░░░░░░░░░░░░░░   31.14 % 
+Stassen_Tea_Solution_BE  1 hr 9 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
+Stassen_Tea_Solution_FE  35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
+modules                  17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
 
 💻 Operating System: 
-Windows                  5 hrs 37 mins       ████████████████░░░░░░░░░   64.82 % 
-Linux                    3 hrs 3 mins        █████████░░░░░░░░░░░░░░░░   35.18 % 
+Windows                  5 hrs 9 mins        █████████████████░░░░░░░░   66.85 % 
+Linux                    2 hrs 33 mins       ████████░░░░░░░░░░░░░░░░░   33.15 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 8 mins (24.76%)
+⏱ AI Coding Time: 1 hr 40 mins (21.76%)
 
-✍️ 2,571 lines written by AI, 439 lines written by hand (85.42% AI-written)
+✍️ 2,569 lines written by AI, 414 lines written by hand (86.12% AI-written)
 
-🔤 3,364,887 Input Tokens, 156,152 Output Tokens
+🔤 2,754,313 Input Tokens, 134,286 Output Tokens
 
-💵 $22.18 Estimated AI Cost This Week
+💵 $18.04 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 53 AI Prompts
+🧠 10 AI Sessions, 42 AI Prompts
 
-Opus                     2,271 lines         ██████████████████████░░░   86.91 % 
-Sonnet                   342 lines           ███░░░░░░░░░░░░░░░░░░░░░░   13.09 % 
+Opus                     2,269 lines         ██████████████████████░░░   86.90 % 
+Sonnet                   342 lines           ███░░░░░░░░░░░░░░░░░░░░░░   13.10 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 85.42% of written lines came from AI
-📄 Detailed Prompter — average 729 characters per prompt
+🤖 AI-Driven — 86.12% of written lines came from AI
+📄 Detailed Prompter — average 885 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 19.0% of changed lines were hand-edited
+🚀 High AI Trust — 18.05% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
