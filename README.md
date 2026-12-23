@@ -1,10 +1,10 @@
+I like to understand how things work at the lowest level: C, computer systems and LLMs. I also build embedded hardware and full-stack web apps.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-  <img src="assets/banner-dark.svg" width="100%" alt="Animated sketches of self-attention, virtual memory translation and a Fourier series" />
+  <img src="assets/banner-dark.svg" width="100%" alt="Animated diagrams: a Transformer block with attention heads, an x86-64 four-level page walk, and Fourier epicycles tracing a square wave" />
 </picture>
-
-I like to understand how things work at the lowest level: C, computer systems and LLMs. I also build embedded hardware and full-stack web apps.
 
 ### Currently
 
