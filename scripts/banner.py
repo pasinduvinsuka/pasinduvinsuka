@@ -15,30 +15,17 @@ Three real diagrams, each with its own calm loop:
 Pure CSS animation, so it plays inside GitHub's <img> rendering, and it
 holds still on prefers-reduced-motion. Usage: banner.py <out-dir>
 """
-import base64
 import math
 import sys
 from html import escape
 from pathlib import Path
 
-from profile_cards import MONO, THEMES, W
+from profile_cards import MONO, THEMES, W, font_faces
 
-FONT_DIR = Path(__file__).with_name("fonts")  # JetBrains Mono subsets, SIL OFL 1.1 (fonts/OFL.txt)
-MONO = "'JBM','JetBrains Mono'," + MONO
 
 H = 250
 PANEL = W / 3
 KF = []  # generated @keyframes
-
-
-def font_faces():
-    """Embed the subset fonts: an SVG shown as <img> cannot fetch web fonts."""
-    out = []
-    for weight, name in [(400, "Regular"), (700, "Bold")]:
-        data = base64.b64encode((FONT_DIR / f"JetBrainsMono-{name}.subset.woff2").read_bytes()).decode()
-        out.append(f"@font-face{{font-family:'JBM';font-weight:{weight};"
-                   f"src:url(data:font/woff2;base64,{data}) format('woff2')}}")
-    return "\n".join(out)
 
 
 def window(name, dur, on, off, fade=2.0):
