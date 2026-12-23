@@ -8,10 +8,11 @@ I like to understand how things work at the lowest level: C, computer systems an
 
 ### Currently
 
-- Learning C and computer systems from first principles
-- Exploring how LLMs work, from scratch
-- Studying signals and other low-level ideas
-- Building my final-year project
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/now-light.svg" />
+  <img src="assets/now-dark.svg" width="100%" alt="Learning C and computer systems from first principles. Exploring how LLMs work, from scratch. Studying signals and other low-level ideas. Building my final-year project." />
+</picture>
 
 ### Stack
 

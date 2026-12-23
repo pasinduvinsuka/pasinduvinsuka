@@ -17,7 +17,7 @@ from html import escape
 from pathlib import Path
 
 W = 840
-PAD = 14  # left/right inset, matches the banner's left edge
+PAD = 0  # left/right inset: SVG text lines up with the README headings
 
 THEMES = {
     "dark": dict(bg="#0d1117", card="#161b22", border="#30363d", fg="#e6edf3",
