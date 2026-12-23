@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Render the animated profile banner (dark and light SVG).
 
-Three untitled panels share one 8-second cycle of four 2-second phases:
+Three untitled panels share one 16-second cycle of four 4-second phases:
 - Attention: each token in turn is the query; arcs flow to the keys and
   bars under the tokens show the softmax weights.
 - Virtual memory: each virtual address in turn is translated; the page
@@ -16,11 +16,26 @@ import math
 import sys
 from pathlib import Path
 
-from profile_cards import FONT, MONO, THEMES, W
+from profile_cards import MONO, THEMES, W
+
+import base64
+
+FONT_DIR = Path(__file__).with_name("fonts")  # JetBrains Mono subsets, SIL OFL 1.1 (fonts/OFL.txt)
+MONO = "'JBM','JetBrains Mono'," + MONO
+
+
+def font_faces():
+    """Embed the subset fonts: an SVG shown as <img> cannot fetch web fonts."""
+    out = []
+    for weight, name in [(400, "Regular"), (700, "Bold")]:
+        data = base64.b64encode((FONT_DIR / f"JetBrainsMono-{name}.subset.woff2").read_bytes()).decode()
+        out.append(f"@font-face{{font-family:'JBM';font-weight:{weight};"
+                   f"src:url(data:font/woff2;base64,{data}) format('woff2')}}")
+    return "\n".join(out)
 
 H = 212
 PANEL = W / 3
-CYCLE = 8  # seconds; 4 phases of 2s
+CYCLE = 16  # seconds; 4 phases of 4s, crossfading
 CAP_Y = 188
 
 TOKENS = ["how", "do", "LLMs", "work"]
@@ -36,7 +51,7 @@ OFFSETS = [0x3A4, 0x01C, 0xF08, 0x7B2]  # byte offset within the page, per phase
 
 def phase(i, body):
     cls = "ph p0" if i == 0 else "ph"
-    return f'<g class="{cls}" style="animation-delay:{2 * i}s">{body}</g>'
+    return f'<g class="{cls}" style="animation-delay:{CYCLE // 4 * i}s">{body}</g>'
 
 
 def attention(t):
@@ -61,7 +76,7 @@ def attention(t):
                 f'class="grow" fill="{t["accent"]}" fill-opacity="{0.35 + w:.2f}"/>'
             )
         body.append(f'<rect x="{cx[i] - 26}" y="{y - 13}" width="52" height="26" rx="13" fill="{t["accent"]}" filter="url(#glow)"/>')
-        body.append(f'<text x="{cx[i]}" y="{CAP_Y}" class="f" text-anchor="middle">q = {TOKENS[i]}</text>')
+        body.append(f'<text x="{cx[i]}" y="{CAP_Y}" class="f c" text-anchor="middle">q = {TOKENS[i]}</text>')
         out.append(phase(i, "".join(body)))
     for i, tok in enumerate(TOKENS):
         out.append(
@@ -91,7 +106,7 @@ def virtual_memory(t):
             f'stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>'
             f'<rect x="{vx}" y="{ys[v]}" width="{bw}" height="{bh}" rx="5" fill="{t["accent2"]}" fill-opacity=".18" stroke="{t["accent2"]}"/>'
             f'<rect x="{px}" y="{ys[p]}" width="{bw}" height="{bh}" rx="5" fill="{t["accent2"]}" fill-opacity=".18" stroke="{t["accent2"]}" class="land"/>'
-            f'<text x="{x0 + PANEL / 2}" y="{CAP_Y}" class="f" text-anchor="middle">'
+            f'<text x="{x0 + PANEL / 2}" y="{CAP_Y}" class="f c" text-anchor="middle">'
             f'0x<tspan class="hi2">{v}</tspan>{off:03X} → 0x<tspan class="hi2">{p}</tspan>{off:03X}</text>'
         ))
     for k in range(4):
@@ -129,7 +144,7 @@ def fourier(t):
             f'<path d="{wave(left, span, period, amp, cy, [newest])}" fill="none" stroke="{t["muted"]}" stroke-opacity=".55" stroke-width="1.2"/>'
             f'<path d="{wave(left, span, period, amp, cy, ks[:n + 1])}" fill="none" stroke="{t["accent"]}" stroke-width="2.5" stroke-linejoin="round" filter="url(#glow)"/>'
             f'</g></g>'
-            f'<text x="{x0 + PANEL / 2}" y="{CAP_Y}" class="f" text-anchor="middle">'
+            f'<text x="{x0 + PANEL / 2}" y="{CAP_Y}" class="f c" text-anchor="middle">'
             f'Σ sin(kt)/k,  k = {", ".join(str(k) for k in ks[:n + 1])}</text>'
         )
         out.append(phase(n, body))
@@ -138,28 +153,30 @@ def fourier(t):
 
 def render(t):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Animated sketches: tokens attending to each other, virtual addresses translated to physical frames, and a Fourier series converging to a square wave">
-<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
 <style>
-text{{font-family:{FONT};fill:{t["fg"]}}}
+{font_faces()}
+text{{font-family:{MONO};fill:{t["fg"]}}}
 .tok{{font-family:{MONO};font-size:12px}}
 .lbl{{font-family:{MONO};font-size:11px;fill:{t["muted"]}}}
 .f{{font-family:{MONO};font-size:12px;fill:{t["muted"]}}}
 .hi2{{fill:{t["accent2"]};font-weight:700}}
-.ph{{opacity:0;animation:ph {CYCLE}s infinite}}
-@keyframes ph{{0%{{opacity:0}}4%,21%{{opacity:1}}25%,100%{{opacity:0}}}}
-.flow{{stroke-dasharray:5 5;animation:flow .8s linear infinite}}
+.ph{{opacity:0;animation:ph {CYCLE}s ease-in-out infinite}}
+@keyframes ph{{0%{{opacity:0}}7%,25%{{opacity:1}}32%,100%{{opacity:0}}}}
+.c{{animation:cap {CYCLE}s ease-in-out infinite;animation-delay:inherit}}
+@keyframes cap{{0%,1%{{opacity:0}}5%,21%{{opacity:1}}24%,100%{{opacity:0}}}}
+.flow{{stroke-dasharray:5 5;animation:flow 3s linear infinite}}
 @keyframes flow{{to{{stroke-dashoffset:-10}}}}
-.grow{{transform-box:fill-box;transform-origin:bottom;animation:grow 2s ease-out infinite}}
-@keyframes grow{{0%{{transform:scaleY(0)}}30%,100%{{transform:scaleY(1)}}}}
-.pulse{{stroke-dasharray:14 100;animation:pulse 2s ease-in-out infinite}}
-@keyframes pulse{{0%{{stroke-dashoffset:14}}70%,100%{{stroke-dashoffset:-100}}}}
-.land{{animation:land 2s infinite}}
-@keyframes land{{0%,60%{{fill-opacity:0}}75%,100%{{fill-opacity:.25}}}}
-.scroll{{animation:scroll 4s linear infinite}}
+.grow{{transform-box:fill-box;transform-origin:bottom;animation:grow {CYCLE}s cubic-bezier(.2,.7,.3,1) infinite;animation-delay:inherit}}
+@keyframes grow{{0%,2%{{transform:scaleY(0)}}14%,100%{{transform:scaleY(1)}}}}
+.pulse{{stroke-dasharray:14 100;animation:pulse {CYCLE}s ease-in-out infinite;animation-delay:inherit}}
+@keyframes pulse{{0%,3%{{stroke-dashoffset:14}}19%,100%{{stroke-dashoffset:-100}}}}
+.land{{animation:land {CYCLE}s ease-in-out infinite;animation-delay:inherit}}
+@keyframes land{{0%,16%{{fill-opacity:0}}21%,100%{{fill-opacity:.25}}}}
+.scroll{{animation:scroll 12s linear infinite}}
 @keyframes scroll{{to{{transform:translateX(-112px)}}}}
 @media (prefers-reduced-motion:reduce){{*{{animation:none!important}}.p0{{opacity:1}}}}
 </style>
-<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="12" fill="{t["card"]}" stroke="{t["border"]}"/>
 <line x1="{PANEL:.0f}" y1="28" x2="{PANEL:.0f}" y2="{H - 28}" stroke="{t["track"]}"/>
 <line x1="{2 * PANEL:.0f}" y1="28" x2="{2 * PANEL:.0f}" y2="{H - 28}" stroke="{t["track"]}"/>
 {attention(t)}
