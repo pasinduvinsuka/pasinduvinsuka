@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="288" viewBox="0 0 840 288" role="img" aria-label="Most active on Thursday: 782 contributions, last 12 months">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1f2328}
+.big{font-size:24px;font-weight:700}
+.s{font-size:13px;fill:#59636e}
+.n{font-size:13px;font-weight:600}
+.v{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;font-size:12px;fill:#59636e}
+.c{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;font-size:14px;font-weight:700}
+.m{font-size:13px;fill:#59636e}
+</style>
+<rect x=".5" y=".5" width="839" height="287" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="40" y="56" class="big">Most active on Thursday</text>
+<text x="40" y="80" class="s">782 contributions</text>
+<text x="800" y="56" class="m" text-anchor="end">GitHub · last 12 months</text>
+<rect x="68.3" y="158.8" width="52" height="81.2" rx="6" fill="#d0d7de"/><text x="94.3" y="132.8" class="c" text-anchor="middle">138</text><text x="94.3" y="149.8" class="v" text-anchor="middle">18%</text><text x="94.3" y="264" class="m" text-anchor="middle">Mon</text><rect x="176.9" y="198.8" width="52" height="41.2" rx="6" fill="#d0d7de"/><text x="202.9" y="172.8" class="c" text-anchor="middle">70</text><text x="202.9" y="189.8" class="v" text-anchor="middle">9%</text><text x="202.9" y="264" class="m" text-anchor="middle">Tue</text><rect x="285.4" y="179.4" width="52" height="60.6" rx="6" fill="#d0d7de"/><text x="311.4" y="153.4" class="c" text-anchor="middle">103</text><text x="311.4" y="170.4" class="v" text-anchor="middle">13%</text><text x="311.4" y="264" class="m" text-anchor="middle">Wed</text><rect x="394.0" y="130.0" width="52" height="110.0" rx="6" fill="#4c6ef5"/><text x="420.0" y="104.0" class="c" text-anchor="middle">187</text><text x="420.0" y="121.0" class="v" text-anchor="middle">24%</text><text x="420.0" y="264" class="n" text-anchor="middle">Thu</text><rect x="502.6" y="198.2" width="52" height="41.8" rx="6" fill="#d0d7de"/><text x="528.6" y="172.2" class="c" text-anchor="middle">71</text><text x="528.6" y="189.2" class="v" text-anchor="middle">9%</text><text x="528.6" y="264" class="m" text-anchor="middle">Fri</text><rect x="611.1" y="201.8" width="52" height="38.2" rx="6" fill="#d0d7de"/><text x="637.1" y="175.8" class="c" text-anchor="middle">65</text><text x="637.1" y="192.8" class="v" text-anchor="middle">8%</text><text x="637.1" y="264" class="m" text-anchor="middle">Sat</text><rect x="719.7" y="152.9" width="52" height="87.1" rx="6" fill="#d0d7de"/><text x="745.7" y="126.9" class="c" text-anchor="middle">148</text><text x="745.7" y="143.9" class="v" text-anchor="middle">19%</text><text x="745.7" y="264" class="m" text-anchor="middle">Sun</text>
+</svg>
