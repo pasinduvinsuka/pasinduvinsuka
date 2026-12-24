@@ -2,8 +2,8 @@ name: Profile cards
 
 on:
   schedule:
-    # Runs at 12am IST
-    - cron: '30 18 * * *'
+    # Every 3 hours (GitHub may start scheduled runs late)
+    - cron: '17 */3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -34,8 +34,10 @@ jobs:
               }
             }' > "$RUNNER_TEMP/contrib.json"
 
-      # WakaTime stats come from the public profile; no token needed.
+      # With the key, WakaTime numbers are live (today included).
       - name: Render SVG cards
+        env:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
         run: python3 scripts/profile_cards.py pasinduvinsuka assets --contrib-json "$RUNNER_TEMP/contrib.json"
 
       - name: Commit if changed

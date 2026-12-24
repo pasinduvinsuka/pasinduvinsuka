@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Render profile stat cards (dark and light SVG), monochrome, no frame.
 
-- wakatime-*.svg: WakaTime's public last-7-days stats (no token needed).
+- wakatime-*.svg: WakaTime, last 7 days. With WAKATIME_API_KEY set it sums
+  the live daily summaries (today included); without it, it falls back to
+  the public stats, which WakaTime caches for about a day and which leave
+  out today.
 - weekdays-*.svg: GitHub contributions by weekday, from a saved GraphQL
   contributionsCollection result (--contrib-json).
 
@@ -11,6 +14,7 @@ cannot fetch web fonts).
 import argparse
 import base64
 import json
+import os
 import sys
 import urllib.request
 from html import escape
@@ -158,6 +162,45 @@ def write(out, stem, fn, data):
         (out / f"{stem}-{name}.svg").write_text(fn(data, theme), encoding="utf-8")
 
 
+def waka_get(url, key=None):
+    headers = {"User-Agent": "profile-readme-card"}
+    if key:
+        headers["Authorization"] = "Basic " + base64.b64encode(key.encode()).decode()
+    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=30) as r:
+        return json.load(r)
+
+
+def from_summaries(days):
+    """Fold daily summaries into the shape of the stats endpoint."""
+    def fold(field):
+        acc = {}
+        for day in days:
+            for it in day.get(field) or []:
+                acc[it["name"]] = acc.get(it["name"], 0) + it["total_seconds"]
+        tot = sum(acc.values())
+        return [{"name": n, "total_seconds": v, "percent": 100 * v / tot if tot else 0}
+                for n, v in sorted(acc.items(), key=lambda kv: -kv[1])]
+    per_day = [d["grand_total"]["total_seconds"] for d in days]
+    total = sum(per_day)
+    active = sum(1 for v in per_day if v > 0) or 1
+    return {"languages": fold("languages"), "editors": fold("editors"),
+            "categories": fold("categories"), "total_seconds": total,
+            "daily_average": total / active}
+
+
+def fetch_waka(user):
+    key = os.environ.get("WAKATIME_API_KEY", "").strip()
+    if key:
+        try:
+            days = waka_get("https://wakatime.com/api/v1/users/current/summaries?range=last_7_days", key)["data"]
+            print("WakaTime: live summaries (today included).")
+            return from_summaries(days)
+        except Exception as e:  # bad key or API hiccup: fall back to public stats
+            print(f"WakaTime summaries failed ({e}); using public stats.")
+    print("WakaTime: public stats (cached by WakaTime, today excluded).")
+    return waka_get(f"https://wakatime.com/api/v1/users/{user}/stats/last_7_days")["data"]
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("user", help="WakaTime username")
@@ -169,14 +212,9 @@ def main():
     failed = False
 
     if a.waka_json:
-        data = json.loads(a.waka_json.read_text())
+        d = json.loads(a.waka_json.read_text())["data"]
     else:
-        req = urllib.request.Request(
-            f"https://wakatime.com/api/v1/users/{a.user}/stats/last_7_days",
-            headers={"User-Agent": "profile-readme-card"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            data = json.load(r)
-    d = data["data"]
+        d = fetch_waka(a.user)
     if d.get("languages"):
         write(a.out, "wakatime", render, d)
     else:
