@@ -1,4 +1,4 @@
-I like to understand how things work at the lowest level: C, computer systems and LLMs. I also build embedded hardware and full-stack web apps.
+I like to understand how things work at the lowest level: C, computer systems and LLMs. I also build full-stack web apps.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
